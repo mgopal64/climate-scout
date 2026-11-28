@@ -1172,15 +1172,6 @@
   "guessed": false
  },
  {
-  "ats": "greenhouse",
-  "slug": "magrathea",
-  "name": "Magrathea",
-  "sources": [
-   "Climate Draft (Lowercarbon + dozens of climate VCs)"
-  ],
-  "guessed": false
- },
- {
   "ats": "ashby",
   "slug": "Marathon Fusion",
   "name": "Marathon Fusion",
