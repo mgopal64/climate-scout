@@ -1,14 +1,14 @@
-# Discovery report - 2026-11-30 23:28 UTC
+# Discovery report - 2026-12-02 08:05 UTC
 **238 pollable companies** (greenhouse: 87, ashby: 87, lever: 44, workable: 18, lever_eu: 1, smartrecruiters: 1)
 
 ## Getro boards
 | Board | Network | Jobs | Companies |
 |---|---|---|---|
-| Breakthrough Energy Ventures | 1533 | 1569 | 68 |
-| Breakthrough Energy Fellows | 2567 | 122 | 36 |
-| Elemental Impact | 624 | 1313 | 63 |
-| Energy Impact Partners | 253 | 1433 | 67 |
-| Energize Capital | 1212 | 158 | 26 |
+| Breakthrough Energy Ventures | 1533 | 1557 | 68 |
+| Breakthrough Energy Fellows | 2567 | 125 | 36 |
+| Elemental Impact | 624 | 1291 | 64 |
+| Energy Impact Partners | 253 | 1416 | 67 |
+| Energize Capital | 1212 | 150 | 26 |
 
 ## Companies contributed per source
 - Breakthrough Energy Fellows: 6
@@ -20,13 +20,13 @@
 - seeds: 3
 
 ## Unsupported ATS links seen (covered by daily catch-all)
-{'workday': 177}
+{'workday': 176}
 
 ## Guessed slugs - sanity check these (1)
 - Graphyte -> ashby/graphyte
 
-## No ATS found (148) - add to seeds.yaml with ats/slug if you care
-Advanced Agriscience, AeroShield, Aeroseal, Airloom Energy, Allume Energy, AmHyTech, Ampaire, Anning Corporation, Arboresque, Arculus Solutions, ArkeaBio, Arnergy, Artyc, Assetcool, AtmosZero, Atomic Canyon, Atomic Data, Ayr Energy, Bidgely, Blue Planet Energy Systems, LLC, Blue World Technologies, Blyncsy, Borealis Fusion, Boston Metal, Brightband, BurnBot, CERT Systems, Capture6, CarbonCure Technologies, CeresAI, ChargerHelp!, Chargetrip, ChemFinity Technologies, Chement, Dimensional Energy, Dragonfly Energy Corporation, ERock, ESG Book, Elum Energy, Enchanted Rock, Energy Dome, Ev.energy, Farm Link Hawai‘i, Fast Radius, Felt, Fleet Robotics, Forum Mobility, Full Harvest, Geli, Gencores, Geologicai, Greenly, Grid Status, Gridstrong, H2site, Hawaii'i 'Ulu Cooperative, HeatTransformers, Heliogen, Hephae Energy Technology, Hertha Metals, Holocene, Hometree, Hoofprint Biome, HyperHeat, Infravision, Innowatts, Instagrid, Ion Solar, Jupiter Intelligence, Kayrros, Kodama Systems, Lastwall Networks, Inc., LiftOFF Technology, Lilac Solutions, Logical Buildings, LuxWall, MacroCycle, Magnetless, Mangrove Lithium, Mantel, Manus Bio, Mars Materials, Matroid, Matter., Measurabl, Metafuels, Metro Africa Xpress, Mithril Minerals, Monta, Nature’s Fynd, NitroVolt, Nixtla, Nth Cycle, Nuventura, Our Next Energy, Oxford Flow, PVcase, Paces, Page Technologies, Pioneer Transformers, Plantible Foods, Powernap Energy, Project Canary, Proterra, Qarbotech, Quantela, Queens Carbon, RIFT, Rally, Raptor Maps, RatedPower, Remix, RenewCO2, Reverion, Rheaply, Rize, Rs Technologies, Rubicon, Salient Predictions, Simpli, Sinkco Labs, Site2020, Solar Analytics, Sortera Alloys, Sourcemap, SparkCharge, Stem, StudyTube, Supercircle, Swimlane, Symbium, TS Conductor, TWAICE, Takachar, The Eastern Specialty Company, ThinkLabs AI, TradeLanes, Transaera, Trekker Group, Type One Energy, Unemit, Urbint, Vantem Global, Wattair, ZEDEDA, Zap Energy, mantle8, myenergi
+## No ATS found (149) - add to seeds.yaml with ats/slug if you care
+Advanced Agriscience, AeroShield, Aeroseal, Airloom Energy, Allume Energy, AmHyTech, Ampaire, Anning Corporation, Arboresque, Arculus Solutions, ArkeaBio, Arnergy, Artyc, Assetcool, AtmosZero, Atomic Canyon, Atomic Data, Ayr Energy, Bidgely, Blue Planet Energy Systems, LLC, Blue World Technologies, Blyncsy, Borealis Fusion, Boston Metal, Brightband, BurnBot, CERT Systems, Capture6, CarbonCure Technologies, CeresAI, ChargerHelp!, Chargetrip, ChemFinity Technologies, Chement, Dimensional Energy, Dragonfly Energy Corporation, ERock, ESG Book, Elum Energy, Enchanted Rock, Energy Dome, Ev.energy, Farm Link Hawai‘i, Fast Radius, Felt, Fleet Robotics, Forum Mobility, Full Harvest, Geli, Gencores, Geologicai, Greenly, Grid Status, Gridstrong, H2site, Hawaii'i 'Ulu Cooperative, HeatTransformers, Heliogen, Hephae Energy Technology, Hertha Metals, Holocene, Hometree, Hoofprint Biome, HyperHeat, Infravision, Innowatts, Instagrid, Ion Solar, Jupiter Intelligence, Kayrros, Kodama Systems, Lastwall Networks, Inc., LiftOFF Technology, Lilac Solutions, Logical Buildings, LuxWall, MacroCycle, Magnetless, Mangrove Lithium, Mantel, Manus Bio, Mars Materials, Matroid, Matter., Measurabl, Metafuels, Metro Africa Xpress, Mithril Minerals, Monta, Nature’s Fynd, NitroVolt, Nixtla, Novoloop, Nth Cycle, Nuventura, Our Next Energy, Oxford Flow, PVcase, Paces, Page Technologies, Pioneer Transformers, Plantible Foods, Powernap Energy, Project Canary, Proterra, Qarbotech, Quantela, Queens Carbon, RIFT, Rally, Raptor Maps, RatedPower, Remix, RenewCO2, Reverion, Rheaply, Rize, Rs Technologies, Rubicon, Salient Predictions, Simpli, Sinkco Labs, Site2020, Solar Analytics, Sortera Alloys, Sourcemap, SparkCharge, Stem, StudyTube, Supercircle, Swimlane, Symbium, TS Conductor, TWAICE, Takachar, The Eastern Specialty Company, ThinkLabs AI, TradeLanes, Transaera, Trekker Group, Type One Energy, Unemit, Urbint, Vantem Global, Wattair, ZEDEDA, Zap Energy, mantle8, myenergi
 
 ## Dropped dead boards (1)
 - Graphyte (ashby/graphyte)
