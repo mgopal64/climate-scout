@@ -1,14 +1,14 @@
-# Discovery report - 2026-12-12 03:27 UTC
+# Discovery report - 2026-12-13 02:04 UTC
 **238 pollable companies** (greenhouse: 87, ashby: 87, lever: 44, workable: 18, lever_eu: 1, smartrecruiters: 1)
 
 ## Getro boards
 | Board | Network | Jobs | Companies |
 |---|---|---|---|
-| Breakthrough Energy Ventures | 1533 | 1562 | 66 |
+| Breakthrough Energy Ventures | 1533 | 1559 | 66 |
 | Breakthrough Energy Fellows | 2567 | 129 | 39 |
-| Elemental Impact | 624 | 1294 | 63 |
-| Energy Impact Partners | 253 | 1392 | 67 |
-| Energize Capital | 1212 | 162 | 25 |
+| Elemental Impact | 624 | 1307 | 63 |
+| Energy Impact Partners | 253 | 1405 | 67 |
+| Energize Capital | 1212 | 160 | 25 |
 
 ## Companies contributed per source
 - Breakthrough Energy Fellows: 6
