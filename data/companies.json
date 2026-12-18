@@ -831,15 +831,6 @@
  },
  {
   "ats": "ashby",
-  "slug": "graphyte",
-  "name": "Graphyte",
-  "sources": [
-   "Breakthrough Energy Ventures"
-  ],
-  "guessed": true
- },
- {
-  "ats": "ashby",
   "slug": "GravityClimate",
   "name": "Gravity Climate",
   "sources": [
@@ -1985,6 +1976,15 @@
   "name": "Thea Energy",
   "sources": [
    "Climate Draft (Lowercarbon + dozens of climate VCs)"
+  ],
+  "guessed": false
+ },
+ {
+  "ats": "ashby",
+  "slug": "thinklabs",
+  "name": "ThinkLabs AI",
+  "sources": [
+   "Energy Impact Partners"
   ],
   "guessed": false
  },
