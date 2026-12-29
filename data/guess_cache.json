@@ -1434,7 +1434,7 @@
 },
 "amhytech": {
 "result": null,
-"checked": "2026-12-15T07:44:07.171612+00:00"
+"checked": "2026-12-29T18:09:05.891518+00:00"
 },
 "pyramp": {
 "result": null,
@@ -1446,7 +1446,7 @@
 },
 "giraffebio": {
 "result": null,
-"checked": "2026-12-15T07:44:07.171612+00:00"
+"checked": "2026-12-29T18:09:05.891518+00:00"
 },
 "k1semiconductor": {
 "result": null,
@@ -1455,5 +1455,9 @@
 "galloxsemiconductor": {
 "result": null,
 "checked": "2026-12-24T17:20:31.299798+00:00"
+},
+"valoron": {
+"result": null,
+"checked": "2026-12-29T18:09:05.891518+00:00"
 }
 }
