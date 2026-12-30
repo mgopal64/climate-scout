@@ -1450,7 +1450,7 @@
 },
 "k1semiconductor": {
 "result": null,
-"checked": "2026-12-16T04:48:04.233863+00:00"
+"checked": "2026-12-30T17:43:31.564958+00:00"
 },
 "galloxsemiconductor": {
 "result": null,
@@ -1459,5 +1459,13 @@
 "valoron": {
 "result": null,
 "checked": "2026-12-29T18:09:05.891518+00:00"
+},
+"swiftly": {
+"result": null,
+"checked": "2026-12-30T17:43:31.564958+00:00"
+},
+"xona": {
+"result": null,
+"checked": "2026-12-30T17:43:31.564958+00:00"
 }
 }
